@@ -1,16 +1,54 @@
-## Hi there 👋
+# Hi, I'm Lopamudra 👋
 
-<!--
-**Lopamudra-bisoyi03/Lopamudra-bisoyi03** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend-focused Software Engineer building scalable enterprise applications and AI-powered workflows.
 
-Here are some ideas to get you started:
+## 🚀 Current Focus
+- Agentic AI systems
+- LLM tool-calling workflows
+- Spring Boot microservices
+- FastAPI + React AI apps
+- API orchestration platforms
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Tech Stack
+
+### Backend
+Java • Spring Boot • Python • FastAPI • REST APIs
+
+### Frontend
+React • JavaScript • HTML • CSS
+
+### Database & Cloud
+PostgreSQL • MySQL • AWS
+
+### AI & Automation
+Claude API • OpenAI APIs • Prompt Engineering • AI Workflows
+
+---
+
+## 📌 Featured Project
+
+### 🔹 nlq-api-copilot
+Natural language API copilot using Claude tool-calling, FastAPI, and React.
+
+Features:
+- Natural language query routing
+- Tool-calling workflows
+- Mock enterprise APIs
+- FastAPI backend
+- React frontend
+
+👉 Repo:
+https://github.com/Lopamudra-bisoyi03/nlq-api-copilot
+
+---
+
+## 🌱 Currently Exploring
+- MCP architecture
+- AI agents
+- Multi-agent systems
+- Enterprise AI integration patterns
+
+---
+
+## 📫 Connect With Me
+- LinkedIn: https://www.linkedin.com/in/lopamudra-bisoyi
