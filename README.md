@@ -2,6 +2,9 @@
 
 Backend-focused Software Engineer building scalable enterprise applications and AI-powered workflows.
 
+## 🚀 Portfolio
+🔗 https://ai-engineer-stack--lopamudrabisoyi.replit.app/
+
 ## 🚀 Current Focus
 - Agentic AI systems
 - LLM tool-calling workflows
